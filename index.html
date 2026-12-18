@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Adina Habib | Computer Science Student</title>
+<meta name="claude:search" content="Personal portfolio of Adina Habib, a computer science student and aspiring software developer. Shows education, skills, projects, certifications and contact details in a light plum and ivory design.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light;--steel:#9a7398;--bg:#FAF8F7;--alt:#f3ecf2;--card:#fff;--ink:#3a2439;--muted:#665265;--line:#e6dae5;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(68px + env(safe-area-inset-top,0px))}
+body{font:400 16px/1.7 Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#7d567b;z-index:10}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--steel);outline-offset:3px}
+.w{width:min(1080px,100% - 40px);margin:auto}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:#7d567b;color:#F8F7F3;border-bottom:1px solid #ffffff1a}
+nav{display:flex;justify-content:space-between;align-items:center;height:68px}
+.logo{font-weight:800;text-decoration:none}
+#menu{display:flex;gap:24px;list-style:none}
+#menu a{text-decoration:none;font-size:14px;color:#f8eff7;padding:6px 0;border-bottom:2px solid transparent}
+#menu a:hover,#menu a.on{color:#fff;border-color:#f0d8ee}
+#tog{display:none;background:none;border:0;color:inherit;cursor:pointer;padding:8px}
+.hero{background:radial-gradient(circle at 85% 20%,#c9a0c633,transparent 55%),linear-gradient(150deg,#7d567b,#8d638b);color:#fff;padding:104px 0;text-align:center}
+.hero .intro{margin:auto}
+.hero .btns{justify-content:center}
+h1{font-size:clamp(2.3rem,5.5vw,4rem);line-height:1.1;font-weight:800;letter-spacing:-.03em}
+.role{font-size:1.15rem;font-weight:500;color:#fbf4fa;margin:18px 0 6px}
+.tag{font-size:1.05rem;margin-bottom:16px}
+.intro{color:#fdf8fc;max-width:56ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:8px;border:1px solid #e8cfe6;font:700 14px Manrope,sans-serif;text-decoration:none;cursor:pointer;background:transparent;color:inherit;transition:.2s}
+.btn:hover{transform:translateY(-2px)}
+.fill{background:#F8F7F3;color:#3a2439;border-color:#F8F7F3}
+#skillGrid{grid-template-columns:repeat(4,1fr)}
+@media(max-width:980px){#skillGrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){#skillGrid{grid-template-columns:1fr}}
+section{padding:88px 0}
+.alt{background:var(--alt)}
+h2{font-size:clamp(1.7rem,3.5vw,2.3rem);font-weight:800;letter-spacing:-.02em;line-height:1.2;margin-bottom:32px}
+h3{font-size:1.1rem;line-height:1.35;margin-bottom:8px}
+p+p{margin-top:14px}
+.two{display:grid;grid-template-columns:1.3fr 1fr;gap:48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px;box-shadow:0 8px 24px #101d3510;transition:.25s}
+.card:hover{border-color:var(--steel);transform:translateY(-3px)}
+.card p,.muted{color:var(--muted)}
+.ico{color:var(--steel);margin-bottom:14px}
+.list{list-style:none}
+.list li{padding:12px 0;border-bottom:1px solid var(--line)}
+.edu{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;border-left:4px solid var(--steel)}
+.gpa{background:#7d567b;color:#fff;border-radius:10px;padding:18px 32px;text-align:center}
+.gpa b{display:block;font-size:2.6rem;line-height:1.2}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:14px}
+.chips li{border:1px solid var(--line);border-radius:6px;padding:4px 12px;font-size:13px;font-weight:500}
+.proj{display:flex;flex-direction:column}
+.proj .btns{margin-top:auto;padding-top:20px}
+.dark{background:#825a80;color:#fff;--muted:#fbf4fa}
+form{display:grid;gap:14px}
+label{font-size:13px;font-weight:700;display:grid;gap:6px}
+input,textarea{width:100%;font:16px Manrope,sans-serif;padding:11px 13px;border-radius:8px;border:1px solid #f0d8ee;background:#fff;color:#3a2439}
+.row{display:flex;gap:10px;align-items:center;margin-bottom:16px;overflow-wrap:anywhere}
+footer{background:#6c486a;color:#f8eff7;padding:28px 0;font-size:14px}
+@media(max-width:820px){
+#tog{display:block}
+#menu{display:none;position:absolute;left:0;right:0;top:68px;background:#7d567b;flex-direction:column;gap:6px;padding:16px 24px 24px}
+#menu.open{display:flex}
+.hero{padding:56px 0 80px}
+.two{grid-template-columns:1fr}
+section{padding:60px 0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><nav class="w" aria-label="Main">
+<a class="logo" href="#home">Adina Habib</a>
+<button id="tog" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i data-lucide="menu"></i></button>
+<ul id="menu">
+<li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#certifications">Certifications</a></li><li><a href="#contact">Contact</a></li>
+</ul>
+</nav></header>
+
+<main>
+<section class="hero" id="home"><div class="w">
+<div>
+<h1>Hello, I’m Adina Habib</h1>
+<p class="role">Computer Science Student | Aspiring Software Developer</p>
+<p class="tag">Turning Ideas Into Technology, One Line of Code at a Time.</p>
+<p class="intro">I study computer science at MAJU, Karachi, with a strong interest in programming, software development, databases and the technology shaping what comes next.</p>
+<div class="btns"><a class="btn fill" href="#projects">Explore My Work</a><a class="btn" href="#contact">Get In Touch</a></div>
+</div>
+</div></section>
+
+<section id="about"><div class="w two">
+<div>
+<h2>About me</h2>
+<p>I’m a Computer Science student who enjoys understanding how technology works and using it to build something useful. Programming, software development and databases are where my curiosity is strongest.</p>
+<p class="muted">I’m drawn to real-world problems and like to approach them with logical thinking and a creative mind. I’m committed to steadily improving my technical skills, and I want to grow into a software developer who contributes to meaningful projects.</p>
+</div>
+<ul class="list">
+<li>Curious about new and emerging technologies</li>
+<li>Interested in solving practical problems with code</li>
+<li>Committed to continuous learning</li>
+<li>Logical and creative in approaching challenges</li>
+</ul>
+</div></section>
+
+<section class="alt" id="education"><div class="w">
+<h2>Education</h2>
+<div class="card edu">
+<div><h3>Bachelor of Science in Computer Science</h3><p>Muhammad Ali Jinnah University (MAJU), Karachi</p><p>2024–Present, currently in the 5th semester</p></div>
+<div class="gpa"><b>3.63</b>CGPA</div>
+</div>
+</div></section>
+
+<section id="skills"><div class="w">
+<h2>Technical skills</h2>
+<div class="grid" id="skillGrid"></div>
+<h2 style="margin-top:56px">Tools and technologies</h2>
+<div class="grid" id="toolGrid" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))"></div>
+</div></section>
+
+<section class="alt" id="projects"><div class="w">
+<h2>Projects</h2>
+<div class="grid" id="projGrid"></div>
+</div></section>
+
+<section id="certifications"><div class="w">
+<h2>Certifications and courses</h2>
+<div class="grid" id="certGrid"></div>
+<h2 style="margin-top:56px">Workshops and activities</h2>
+<div class="grid" id="actGrid"></div>
+</div></section>
+
+<section class="alt" id="interests"><div class="w">
+<h2>Interests and learning</h2>
+<p class="muted">Areas I’m exploring as part of an ongoing learning journey.</p>
+<div class="grid" id="intGrid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:24px"></div>
+</div></section>
+
+<section class="dark" id="contact"><div class="w two">
+<div>
+<h2>Let’s Connect</h2>
+<p class="muted" style="margin-bottom:24px">I’m glad to hear about internships, student projects and chances to learn.</p>
+<p class="row"><i data-lucide="mail"></i><a href="mailto:adeenahabib463@gmail.com">adeenahabib463@gmail.com</a></p>
+<p class="row"><i data-lucide="linkedin"></i><a href="https://www.linkedin.com/in/adina-habib-75207934b/" target="_blank" rel="noopener">LinkedIn profile</a></p>
+</div>
+<form id="form">
+<label>Name<input name="n" required autocomplete="name"></label>
+<label>Email<input name="e" type="email" required autocomplete="email"></label>
+<label>Subject<input name="s" required></label>
+<label>Message<textarea name="m" rows="5" required></textarea></label>
+<button class="btn fill" type="submit">Prepare email</button>
+<p id="out" role="status"></p>
+</form>
+</div></section>
+</main>
+<footer><div class="w">© 2026 Adina Habib. Computer Science student, Karachi.</div></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.383.0/dist/umd/lucide.min.js"></script>
+<script>
+// EDIT HERE: paste your project links between the quotes. A button appears only when a link is added.
+const LINKS={bloodRepo:"",bloodDemo:"",buddyRepo:"",buddyDemo:""};
+
+const $=id=>document.getElementById(id);
+const ic=n=>`<i class="ico" data-lucide="${n}"></i>`;
+const chips=a=>`<ul class="chips">${a.map(x=>`<li>${x}</li>`).join("")}</ul>`;
+const card=(icon,title,body="")=>`<article class="card">${ic(icon)}<h3>${title}</h3>${body}</article>`;
+const link=(url,text)=>url?`<a class="btn" href="${url}" target="_blank" rel="noopener">${text}</a>`:"";
+
+$("skillGrid").innerHTML=[
+["code-xml","Programming",["C++ (Basic)"]],
+["database","Database management",["SQL","DBMS","SQL Server"]],
+["cpu","Core concepts",["Object-Oriented Programming","Data Structures Fundamentals","Computer Science Fundamentals"]],
+["puzzle","Design and problem solving",["Database Design","Software Development Fundamentals","Problem Solving"]]
+].map(([i,t,a])=>card(i,t,chips(a))).join("");
+
+$("toolGrid").innerHTML=[["shield","Kali Linux"],["terminal","Linux"],["box","VirtualBox"],["code","Visual Studio Code"],["file-text","Microsoft Office"],["palette","Canva"]].map(([i,t])=>card(i,t)).join("");
+
+$("projGrid").innerHTML=[
+["database","Blood Donation Bank Management System","A SQL Server database project that manages donors, blood groups, donation records, hospitals and blood requests. It demonstrates database design, relational data management, SQL queries and data organisation.",["SQL Server","SQL","DBMS"],"blood"],
+["siren","Emergency Buddy","A safety-focused application prototype designed to help people reach emergency assistance and safety features, with an emphasis on ease of use and practical problem solving.",[],"buddy"]
+].map(([i,t,d,a,k])=>`<article class="card proj">${ic(i)}<h3>${t}</h3><p>${d}</p>${chips(a)}<div class="btns">${link(LINKS[k+"Repo"],"GitHub")}${link(LINKS[k+"Demo"],"Demo")}</div></article>`).join("");
+
+$("certGrid").innerHTML=[
+["network","Industrial Networking Essentials","Cisco Networking Academy (NANOTECHX)"],
+["database","Introduction to Modern Database Systems","29-hour course, score: 86%"],
+["cloud","Azure Cloud / AZ-900 Certification Preparation","MAJU. Exam preparation course"]
+].map(([i,t,d])=>card(i,t,`<p>${d}</p>`)).join("");
+
+$("actGrid").innerHTML=[
+["users","Cybersecurity Workshop, NED University","Took part in a workshop in Karachi organised in collaboration with the Ministry of IT &amp; Telecom and Ignite, gaining exposure to a wider technology learning environment."],
+["hand-helping","University seminar volunteering","Volunteered at a university seminar, contributing to academic activities and working alongside others."]
+].map(([i,t,d])=>card(i,t,`<p>${d}</p>`)).join("");
+
+$("intGrid").innerHTML=[["monitor","Computer Science"],["code-xml","Programming"],["app-window","Software Development"],["database","Database Management"],["cloud","Cloud Computing"],["rocket","Emerging Technologies"],["brain","Artificial Intelligence"],["puzzle","Problem Solving"]].map(([i,t])=>card(i,t)).join("");
+
+if(window.lucide)lucide.createIcons();
+
+// Mobile menu
+const menu=$("menu"),tog=$("tog");
+const setMenu=o=>{menu.classList.toggle("open",o);tog.setAttribute("aria-expanded",o);tog.setAttribute("aria-label",o?"Close menu":"Open menu")};
+tog.onclick=()=>setMenu(!menu.classList.contains("open"));
+menu.onclick=e=>{if(e.target.closest("a"))setMenu(false)};
+addEventListener("keydown",e=>{if(e.key=="Escape")setMenu(false)});
+
+// Active section indicator
+const navLinks=[...menu.querySelectorAll("a")];
+function spy(){
+ let cur="home";
+ navLinks.forEach(a=>{const id=a.hash.slice(1);if($(id).getBoundingClientRect().top<160)cur=id});
+ if(innerHeight+scrollY>=document.body.scrollHeight-4)cur="contact";
+ navLinks.forEach(a=>a.classList.toggle("on",a.hash=="#"+cur));
+}
+addEventListener("scroll",spy,{passive:true});spy();
+
+// Contact form: no server. It builds an email that the visitor sends from their own app.
+$("form").onsubmit=e=>{
+ e.preventDefault();
+ const f=Object.fromEntries(new FormData(e.target));
+ const url=`mailto:adeenahabib463@gmail.com?subject=${encodeURIComponent(f.s)}&body=${encodeURIComponent(f.m+"\n\nFrom: "+f.n+" ("+f.e+")")}`;
+ $("out").innerHTML=`Your message isn’t sent yet. <a href="${url}" target="_blank">Open it in your email app</a> and press send.`;
+};
+</script>
+</body>
+</html>
